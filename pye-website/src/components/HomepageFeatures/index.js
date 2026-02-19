@@ -4,38 +4,35 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
+    title: 'Ready-to-Teach/Use Resources',
+    Svg: require('@site/static/img/ready-to-teach.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        Skip the hours of prep work. Our library is packed with easily accessible, step-by-step projects designed to get your classroom or coding club up and running with physical computing quickly.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
+    title: 'Focus on Computational Thinking',
+    Svg: require('@site/static/img/thinking.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        We provide the structured activities so you can focus on guiding the students. Our resources go beyond just writing code—they teach young engineers how to break down complex problems, spot patterns, and design logical solutions.
       </>
     ),
   },
   {
-    title: 'Powered by React',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
+    title: 'Powered by Micro:bit',
+    Svg: require('@site/static/img/powered-by.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Bring code to life in the real world. Our projects heavily utilize the BBC micro:bit, allowing kids to combine straightforward programming with physical sensors, LEDs, and interactive hardware for hands-on STEM learning.
       </>
     ),
   },
 ];
 
-function Feature({Svg, title, description}) {
+function Feature({ Svg, title, description }) {
   return (
     <div className={clsx('col col--4')}>
       <div className="text--center">

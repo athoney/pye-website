@@ -3,28 +3,67 @@
  * bundles Infima by default. Infima is a CSS framework designed to
  * work well for content-centric websites.
  */
+@import url('https://fonts.googleapis.com/css2?family=Darumadrop+One&family=M+PLUS+Rounded+1c&display=swap');
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-color-primary: #4bc0b6;
+  --ifm-color-primary-dark: #9be3d1;
+  --ifm-color-primary-darker: #8adec9;
+  --ifm-color-primary-darkest: #59d0b2;
+  --ifm-color-primary-light: #ddf5ef;
+  --ifm-color-primary-lighter: #eefaf7;
+  --ifm-color-primary-lightest: #ffffff;
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #fff0cb;
+  --ifm-color-primary-dark: #ffe39d;
+  --ifm-color-primary-darker: #ffdc86;
+  --ifm-color-primary-darkest: #ffc842;
+  --ifm-color-primary-light: #fffdf9;
+  --ifm-color-primary-lighter: #ffffff;
+  --ifm-color-primary-lightest: #ffffff;
+}
+
+.navbar {
+  background-color: #514c70;
+  color: #fff;
+}
+
+.navbar a {
+  color: #fff;
+  font-family: "Darumadrop One", sans-serif;
+}
+
+.navbar a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer {
+  background-color: #514c70;
+  color: #fff;
+  font-family: "Darumadrop One";
+}
+
+.footer__title {
+  color: #fff;
+  font-family: "Darumadrop One";
+
+}
+
+
+nav {
+  font-family: "Darumadrop One", sans-serif !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Darumadrop One", sans-serif;
 }
